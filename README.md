@@ -69,8 +69,7 @@ payment value of canceled and unavailable orders (269.74K).
 - Payment values include shipping.
 - The review comparison shows association only. No analysis was done on whether late
   delivery leads to later cancellations.
-- Amounts are in the dataset's recorded currency (a Brazilian marketplace, so most
-  likely Brazilian reais) and were not converted.
+- Amounts are in Brazilian reais (R$) and were not converted.
 
 ## Project Structure
 ```
